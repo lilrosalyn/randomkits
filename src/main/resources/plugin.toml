@@ -1,0 +1,5 @@
+id = "randomkits"
+name = "RandomKits"
+description = "Random kits"
+version = "${version}"
+mainClass = "dev.rosalyn.randomkits.RandomKits"
