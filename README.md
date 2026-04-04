@@ -34,7 +34,7 @@ Right now, it has the following features:
   - [ ] Foodstuffs
   - [ ] Enchantments
   - [ ] Auction house
-- [ ]Various smaller features:
+- [ ] Various smaller features:
   - [ ] Coin flip
   - [ ] Glows?
   - [ ] Leaderboards
