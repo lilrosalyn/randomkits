@@ -23,28 +23,28 @@ Right now, it has the following features:
 
 # what needs to be done
 
-- Gameplay features:
-  - Block breaking
-  - Make ores give you gold/XP when you mine them
-  - Special items; give them to the player, and let them be used.
-  - Shop
-  - Bank
-  - Map clears
-  - Ender chests
-  - Foodstuffs
-  - Enchantments
-  - Auction house
-- Various smaller features:
-  - Coin flip
-  - Glows?
-  - Leaderboards
-  - Crafting stairs and slabs for the house builders of the community
-- Server features:
-  - Tab and sidebar
-  - Chat format
-  - Staff chat
-  - Moderation utilities
-  - Periodic announcements
-  - Chat games
-  - Nametag display
-  - Join/leave messages
+- [ ] Gameplay features:
+  - [ ] Block breaking
+  - [ ] Make ores give you gold/XP when you mine them
+  - [ ] Special items; give them to the player, and let them be used.
+  - [ ] Shop
+  - [ ] Bank
+  - [ ] Map clears
+  - [ ] Ender chests
+  - [ ] Foodstuffs
+  - [ ] Enchantments
+  - [ ] Auction house
+- [ ]Various smaller features:
+  - [ ] Coin flip
+  - [ ] Glows?
+  - [ ] Leaderboards
+  - [ ] Crafting stairs and slabs for the house builders of the community
+- [ ] Server features:
+  - [ ] Tab and sidebar
+  - [ ] Chat format
+  - [ ] Staff chat
+  - [ ] Moderation utilities
+  - [ ] Periodic announcements
+  - [ ] Chat games
+  - [ ] Nametag display
+  - [ ] Join/leave messages
